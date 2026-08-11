@@ -223,7 +223,7 @@ Continuous Learning
 
 ## Database
 
-- PostgreSQL
+- SQLite
 
 ## DevOps
 
