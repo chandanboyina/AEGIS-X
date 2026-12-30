@@ -327,7 +327,7 @@ The following screenshots showcase key AEGIS-X monitoring and intelligence capab
 Global threat activity, incoming and blocked events, critical alerts, and the health status of national infrastructure.
 
 <p align="center">
-  <img src="aegisx4.jpeg" width="100%" alt="AEGIS-X global threat landscape and national infrastructure dashboard">
+  <img src="aegisx1.jpeg" width="100%" alt="AEGIS-X AI Genome Core enterprise health dashboard">
 </p>
 
 ### 2. Network Monitoring & Infrastructure Metrics
@@ -351,7 +351,7 @@ What-if attack simulation, predicted risk reduction, business impact estimates, 
 A centralized view of enterprise security domains, AI confidence, autonomous learning status, and protection health across identity, endpoints, data, cloud, and applications.
 
 <p align="center">
-  <img src="aegisx1.jpeg" width="100%" alt="AEGIS-X AI Genome Core enterprise health dashboard">
+  <img src="aegisx4.jpeg" width="100%" alt="AEGIS-X global threat landscape and national infrastructure dashboard">
 </p>
 
 ### Features
