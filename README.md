@@ -316,7 +316,43 @@ http://localhost:5173
 
 # 📊 Dashboard
 
-The dashboard provides a unified view of enterprise cybersecurity operations.
+The dashboard provides a unified view of enterprise cybersecurity operations, bringing threat activity, infrastructure health, AI-driven analysis, and response recommendations into one interface.
+
+## Dashboard Preview
+
+The following screenshots showcase key AEGIS-X monitoring and intelligence capabilities.
+
+### 1. Enterprise Security Overview
+
+Global threat activity, incoming and blocked events, critical alerts, and the health status of national infrastructure.
+
+<p align="center">
+  <img src="aegisx4.jpeg" width="100%" alt="AEGIS-X global threat landscape and national infrastructure dashboard">
+</p>
+
+### 2. Network Monitoring & Infrastructure Metrics
+
+Network traffic flows, live security event stream, and infrastructure telemetry including CPU, memory, bandwidth, packets, and alerts.
+
+<p align="center">
+  <img src="aegisx3.jpeg" width="100%" alt="AEGIS-X network monitoring and infrastructure metrics dashboard">
+</p>
+
+### 3. Oracle AI — Risk Simulation & Recommendations
+
+What-if attack simulation, predicted risk reduction, business impact estimates, and prioritized AI-generated response recommendations.
+
+<p align="center">
+  <img src="aegisx2.jpeg" width="100%" alt="AEGIS-X Oracle AI simulation and recommendations dashboard">
+</p>
+
+### 4. AI Genome Core — Enterprise Health
+
+A centralized view of enterprise security domains, AI confidence, autonomous learning status, and protection health across identity, endpoints, data, cloud, and applications.
+
+<p align="center">
+  <img src="aegisx1.jpeg" width="100%" alt="AEGIS-X AI Genome Core enterprise health dashboard">
+</p>
 
 ### Features
 
